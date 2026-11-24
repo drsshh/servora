@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: pos-api
+  datasource:
+    url: jdbc:postgresql://localhost:5433/pos
+    username: pos
+    password: pos
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
